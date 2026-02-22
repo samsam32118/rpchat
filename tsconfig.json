@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@rpchat/core": ["packages/core/src"],
+      "@rpchat/core/*": ["packages/core/src/*"],
+      "@rpchat/agent": ["packages/agent/src"],
+      "@rpchat/agent/*": ["packages/agent/src/*"],
+      "@rpchat/cli": ["packages/cli/src"],
+      "@rpchat/cli/*": ["packages/cli/src/*"],
+      "@rpchat/api": ["packages/api/src"],
+      "@rpchat/api/*": ["packages/api/src/*"]
+    }
+  },
+  "include": ["packages/*/src"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}

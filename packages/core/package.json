@@ -1,0 +1,26 @@
+{
+  "name": "@rpchat/core",
+  "version": "0.0.1",
+  "description": "Core types, models, and persistence for rpchat",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "better-sqlite3": "^11.0.0",
+    "typescript": "^5.7.0"
+  }
+}
